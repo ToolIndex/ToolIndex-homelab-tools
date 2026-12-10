@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "name": "Homepage",
+    "description": "Homepage is a self-hosted, highly customizable application dashboard that brings bookmarks, widgets and service integrations together on one start page.",
+    "category": "Productivity & Organization",
+    "github_url": "https://github.com/gethomepage/homepage",
+    "website_url": "https://gethomepage.dev/"
+  }
+]
