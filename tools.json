@@ -7,13 +7,6 @@
     "website_url": "https://linkding.link/"
   },
   {
-    "name": "Paperless-ngx",
-    "description": "A community-supported supercharged document management system: scan, index and archive all your documents.",
-    "category": "Documents & Knowledge",
-    "github_url": "https://github.com/paperless-ngx/paperless-ngx",
-    "website_url": "https://docs.paperless-ngx.com/"
-  },
-  {
     "name": "Uptime Kuma",
     "description": "A fancy self-hosted monitoring tool.",
     "category": "Monitoring & Observability",

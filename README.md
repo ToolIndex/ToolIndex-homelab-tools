@@ -3,18 +3,18 @@
 
 # ToolIndex — Homelab Tools
 
-**8 curated homelab tools**, automatically synced nightly from [ToolIndex](https://toolindex.dev).
+**7 curated homelab tools**, automatically synced nightly from [ToolIndex](https://toolindex.dev).
 
 [![Visit ToolIndex](https://img.shields.io/badge/Visit%20ToolIndex-black?style=for-the-badge)](https://toolindex.dev)
 
-![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--20-brightgreen?style=flat-square)
+![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--21-brightgreen?style=flat-square)
 </div>
 
 ---
 
 ## Categories
 
-- [Documents & Knowledge](#documents-knowledge) (2)
+- [Documents & Knowledge](#documents-knowledge) (1)
 - [Monitoring & Observability](#monitoring-observability) (1)
 - [Networking & Remote Access](#networking-remote-access) (2)
 - [Productivity & Organization](#productivity-organization) (1)
@@ -29,11 +29,6 @@
 
 Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.  
   [GitHub](https://github.com/sissbruecker/linkding) · [Website](https://linkding.link/)
-
-### Paperless-ngx ![stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=flat-square&label=★&color=gold)
-
-A community-supported supercharged document management system: scan, index and archive all your documents.  
-  [GitHub](https://github.com/paperless-ngx/paperless-ngx) · [Website](https://docs.paperless-ngx.com/)
 
 ## Monitoring & Observability
 
@@ -77,4 +72,4 @@ Fast, secure, efficient backup program.
 
 ---
 
-<div align="center"><sub>Last synced: 2026-12-20 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
+<div align="center"><sub>Last synced: 2026-12-21 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
