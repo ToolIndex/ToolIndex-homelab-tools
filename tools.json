@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "name": "Ollama",
+    "description": "It downloads and runs open language models such as Gemma, Qwen or DeepSeek on your own computer and offers them through a command line and a local REST API.",
+    "category": "AI & Machine Learning",
+    "github_url": "https://github.com/ollama/ollama",
+    "website_url": "https://ollama.com/"
+  },
+  {
+    "name": "Open WebUI",
+    "description": "Self-hosted chat interface for local and cloud AI models that connects to Ollama and OpenAI-compatible APIs, with document chat, web search and tools.",
+    "category": "AI & Machine Learning",
+    "github_url": "https://github.com/open-webui/open-webui",
+    "website_url": "https://openwebui.com/"
+  },
+  {
+    "name": "n8n",
+    "description": "It connects apps and AI models in visual workflows, so you can automate tasks across hundreds of services and add custom code wherever the building blocks end.",
+    "category": "Automation & Workflows",
+    "github_url": "https://github.com/n8n-io/n8n",
+    "website_url": "https://n8n.io/"
+  },
+  {
+    "name": "Portainer",
+    "description": "It gives you a web interface to manage Docker, Swarm, Podman and Kubernetes environments, so containers, stacks, images and volumes no longer need the command line.",
+    "category": "Containers & Orchestration",
+    "github_url": "https://github.com/portainer/portainer",
+    "website_url": "https://www.portainer.io/"
+  },
+  {
+    "name": "Paperless-ngx",
+    "description": "It scans, recognises and indexes your paper documents on your own server, so you can find any letter, invoice or contract later through full text search.",
+    "category": "Documents & Knowledge",
+    "github_url": "https://github.com/paperless-ngx/paperless-ngx",
+    "website_url": "https://docs.paperless-ngx.com/"
+  },
+  {
+    "name": "Stirling-PDF",
+    "description": "It lets you merge, split, convert, sign, redact and OCR PDF files in the browser on your own server, without uploading documents to an outside service.",
+    "category": "Documents & Knowledge",
+    "github_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "website_url": "https://stirling.com/"
+  },
+  {
+    "name": "Home Assistant",
+    "description": "It connects smart home devices from many brands on a server in your home, so you can control them from one dashboard and automate them without a cloud service.",
+    "category": "Home Automation & IoT",
+    "github_url": "https://github.com/home-assistant/core",
+    "website_url": "https://www.home-assistant.io/"
+  },
+  {
+    "name": "Immich",
+    "description": "It backs up photos and videos from your phone to your own server and lets you browse, search and share them in a web app and mobile apps.",
+    "category": "Media & Streaming",
+    "github_url": "https://github.com/immich-app/immich",
+    "website_url": "https://immich.app/"
+  },
+  {
+    "name": "Jellyfin",
+    "description": "It organises your movies, shows, music and photos on your own server and streams them to browsers, phones and TVs, without paid tiers or licences.",
+    "category": "Media & Streaming",
+    "github_url": "https://github.com/jellyfin/jellyfin",
+    "website_url": "https://jellyfin.org/"
+  },
+  {
+    "name": "Uptime Kuma",
+    "description": "It checks websites, servers and services at short intervals and alerts you through Telegram, Discord, email and many other channels as soon as something goes down.",
+    "category": "Monitoring & Observability",
+    "github_url": "https://github.com/louislam/uptime-kuma",
+    "website_url": "https://uptime.kuma.pet/"
+  },
+  {
+    "name": "Pi-hole",
+    "description": "It blocks ads and trackers for every device in your network at the DNS level, including smart TVs and mobile apps, without installing software on the devices.",
+    "category": "Networking & Remote Access",
+    "github_url": "https://github.com/pi-hole/pi-hole",
+    "website_url": "https://pi-hole.net/"
+  },
+  {
+    "name": "Vaultwarden",
+    "description": "It lets families and small organizations host their own password vault server that works with the official Bitwarden apps, written in Rust for modest hardware.",
+    "category": "Security & Identity",
+    "github_url": "https://github.com/dani-garcia/vaultwarden",
+    "website_url": "https://github.com/dani-garcia/vaultwarden"
+  }
+]
