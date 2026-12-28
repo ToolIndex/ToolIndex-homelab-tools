@@ -3,45 +3,120 @@
 
 # ToolIndex — Homelab Tools
 
-**32 curated homelab tools**, automatically synced nightly from [ToolIndex](https://toolindex.dev).
+**56 curated homelab tools**, automatically synced nightly from [ToolIndex](https://toolindex.dev).
 
 [![Visit ToolIndex](https://img.shields.io/badge/Visit%20ToolIndex-black?style=for-the-badge)](https://toolindex.dev)
 
-![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--27-brightgreen?style=flat-square)
+![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--28-brightgreen?style=flat-square)
 </div>
 
 ---
 
 ## Categories
 
-- [AI & Machine Learning](#ai-machine-learning) (2)
-- [APIs & Backend Platforms](#apis-backend-platforms) (1)
-- [Automation & Workflows](#automation-workflows) (1)
-- [Communication & Collaboration](#communication-collaboration) (1)
-- [Containers & Orchestration](#containers-orchestration) (3)
-- [Development & DevOps](#development-devops) (2)
+- [AI Apps & Workflows](#ai-apps-workflows) (3)
+- [AI Chat & Assistants](#ai-chat-assistants) (5)
+- [AI Images & Video](#ai-images-video) (2)
+- [AI Servers & Speech](#ai-servers-speech) (5)
+- [APIs & Backend Platforms](#apis-backend-platforms) (2)
+- [Automation & Workflows](#automation-workflows) (2)
+- [Communication & Collaboration](#communication-collaboration) (2)
+- [Containers & Orchestration](#containers-orchestration) (5)
+- [Data & Databases](#data-databases) (2)
+- [Development & DevOps](#development-devops) (3)
 - [Documents & Knowledge](#documents-knowledge) (3)
 - [Home Automation & IoT](#home-automation-iot) (2)
 - [Media & Streaming](#media-streaming) (4)
-- [Monitoring & Observability](#monitoring-observability) (3)
+- [Monitoring & Observability](#monitoring-observability) (4)
 - [Networking & Remote Access](#networking-remote-access) (5)
 - [Productivity & Organization](#productivity-organization) (2)
-- [Security & Identity](#security-identity) (2)
-- [Storage & Backup](#storage-backup) (1)
+- [Security & Identity](#security-identity) (3)
+- [Storage & Backup](#storage-backup) (2)
 
 ---
 
-## AI & Machine Learning
+## AI Apps & Workflows
+
+### Dify ![stars](https://img.shields.io/github/stars/langgenius/dify?style=flat-square&label=★&color=gold)
+
+Open-source platform for building AI workflows, agents, chatbots and RAG apps in a visual editor, self-hosted with Docker Compose or used in Dify Cloud.  
+  [GitHub](https://github.com/langgenius/dify) · [Website](https://dify.ai)
+
+### Langflow ![stars](https://img.shields.io/github/stars/langflow-ai/langflow?style=flat-square&label=★&color=gold)
+
+Visual builder for AI agents and workflows with a Python core, a playground for testing, and every flow available as an API or MCP server.  
+  [GitHub](https://github.com/langflow-ai/langflow) · [Website](https://www.langflow.org)
+
+### RAGFlow ![stars](https://img.shields.io/github/stars/infiniflow/ragflow?style=flat-square&label=★&color=gold)
+
+Open-source RAG engine with deep document understanding, template-based chunking, agentic retrieval and grounded citations, self-hosted with Docker.  
+  [GitHub](https://github.com/infiniflow/ragflow) · [Website](https://ragflow.io)
+
+## AI Chat & Assistants
+
+### GPT Researcher ![stars](https://img.shields.io/github/stars/assafelovic/gpt-researcher?style=flat-square&label=★&color=gold)
+
+Open deep research agent that plans questions, searches the web and your documents, and writes long, cited research reports with any LLM.  
+  [GitHub](https://github.com/assafelovic/gpt-researcher) · [Website](https://gptr.dev)
+
+### Khoj ![stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=flat-square&label=★&color=gold)
+
+Self-hosted AI second brain that chats with your notes, documents and the web using cloud or local models; now in maintenance mode.  
+  [GitHub](https://github.com/khoj-ai/khoj) · [Website](https://khoj.dev)
+
+### LobeHub ![stars](https://img.shields.io/github/stars/lobehub/lobehub?style=flat-square&label=★&color=gold)
+
+Self-hostable workspace for AI agents, formerly LobeChat: chat with 40+ model providers, build agent teams, tasks, memory and MCP skills.  
+  [GitHub](https://github.com/lobehub/lobehub) · [Website](https://lobehub.com)
+
+### Open WebUI ![stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat-square&label=★&color=gold)
+
+Self-hosted chat interface for local and cloud AI models that connects to Ollama and OpenAI-compatible APIs, with document chat, web search and tools.  
+  [GitHub](https://github.com/open-webui/open-webui) · [Website](https://openwebui.com/)
+
+### Vane ![stars](https://img.shields.io/github/stars/ItzCrazyKns/Vane?style=flat-square&label=★&color=gold)
+
+Privacy-focused AI answering engine, formerly Perplexica: web search through a bundled SearXNG, answers with cited sources from local or cloud LLMs.  
+  [GitHub](https://github.com/ItzCrazyKns/Vane)
+
+## AI Images & Video
+
+### ComfyUI ![stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=flat-square&label=★&color=gold)
+
+Modular node-based engine for generating images, video, audio and 3D with open models on your own GPU, from Stable Diffusion and Flux to Wan.  
+  [GitHub](https://github.com/Comfy-Org/ComfyUI) · [Website](https://www.comfy.org)
+
+### InvokeAI ![stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=flat-square&label=★&color=gold)
+
+Open-source creative engine for images and video with a layered canvas, node workflows and model manager, running on your own GPU or in Docker.  
+  [GitHub](https://github.com/invoke-ai/InvokeAI) · [Website](https://invoke.ai)
+
+## AI Servers & Speech
+
+### LiteLLM ![stars](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square&label=★&color=gold)
+
+Self-hosted AI gateway that puts over 100 LLM providers behind one OpenAI-compatible API, with virtual keys, budgets, spend tracking and an admin UI.  
+  [GitHub](https://github.com/BerriAI/litellm) · [Website](https://www.litellm.ai)
+
+### llama.cpp ![stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=flat-square&label=★&color=gold)
+
+Lightweight C/C++ engine for running GGUF language models on CPUs and GPUs, with a CLI, an OpenAI-compatible server and a built-in chat app.  
+  [GitHub](https://github.com/ggml-org/llama.cpp) · [Website](https://llama.app)
 
 ### Ollama ![stars](https://img.shields.io/github/stars/ollama/ollama?style=flat-square&label=★&color=gold)
 
 It downloads and runs open language models such as Gemma, Qwen or DeepSeek on your own computer and offers them through a command line and a local REST API.  
   [GitHub](https://github.com/ollama/ollama) · [Website](https://ollama.com/)
 
-### Open WebUI ![stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat-square&label=★&color=gold)
+### Speaches ![stars](https://img.shields.io/github/stars/speaches-ai/speaches?style=flat-square&label=★&color=gold)
 
-Self-hosted chat interface for local and cloud AI models that connects to Ollama and OpenAI-compatible APIs, with document chat, web search and tools.  
-  [GitHub](https://github.com/open-webui/open-webui) · [Website](https://openwebui.com/)
+OpenAI-compatible speech server for your own hardware: transcription and translation with faster-whisper, speech output with Kokoro and Piper, plus a realtime API.  
+  [GitHub](https://github.com/speaches-ai/speaches) · [Website](https://speaches.ai)
+
+### vLLM ![stars](https://img.shields.io/github/stars/vllm-project/vllm?style=flat-square&label=★&color=gold)
+
+Fast open-source engine for running large language models on your own GPUs, with an OpenAI-compatible API server and support for over 200 model architectures.  
+  [GitHub](https://github.com/vllm-project/vllm) · [Website](https://vllm.ai)
 
 ## APIs & Backend Platforms
 
@@ -50,6 +125,11 @@ Self-hosted chat interface for local and cloud AI models that connects to Ollama
 Open source backend in a single file with an SQLite database, realtime subscriptions, user and file management, an admin dashboard and a REST-style API.  
   [GitHub](https://github.com/pocketbase/pocketbase) · [Website](https://pocketbase.io/)
 
+### Supabase ![stars](https://img.shields.io/github/stars/supabase/supabase?style=flat-square&label=★&color=gold)
+
+This backend platform gives web and mobile apps a Postgres database with sign-in, file storage, live updates and ready-made APIs.  
+  [GitHub](https://github.com/supabase/supabase) · [Website](https://supabase.com)
+
 ## Automation & Workflows
 
 ### n8n ![stars](https://img.shields.io/github/stars/n8n-io/n8n?style=flat-square&label=★&color=gold)
@@ -57,7 +137,17 @@ Open source backend in a single file with an SQLite database, realtime subscript
 It connects apps and AI models in visual workflows, so you can automate tasks across hundreds of services and add custom code wherever the building blocks end.  
   [GitHub](https://github.com/n8n-io/n8n) · [Website](https://n8n.io/)
 
+### Node-RED ![stars](https://img.shields.io/github/stars/node-red/node-red?style=flat-square&label=★&color=gold)
+
+This low-code tool connects devices, online services and data in the browser: you draw a flow between ready-made nodes and deploy it with one click.  
+  [GitHub](https://github.com/node-red/node-red) · [Website](https://nodered.org)
+
 ## Communication & Collaboration
+
+### Mattermost ![stars](https://img.shields.io/github/stars/mattermost/mattermost?style=flat-square&label=★&color=gold)
+
+This team chat runs on your own server and combines channels, direct messages and file sharing with apps for desktop and mobile.  
+  [GitHub](https://github.com/mattermost/mattermost) · [Website](https://mattermost.com)
 
 ### ntfy ![stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=flat-square&label=★&color=gold)
 
@@ -65,6 +155,11 @@ Simple HTTP-based push notification service: send messages to your phone or desk
   [GitHub](https://github.com/binwiederhier/ntfy) · [Website](https://ntfy.sh)
 
 ## Containers & Orchestration
+
+### Arcane ![stars](https://img.shields.io/github/stars/getarcaneapp/arcane?style=flat-square&label=★&color=gold)
+
+This web interface manages Docker containers, images, networks, volumes and Compose projects, and can keep the containers up to date for you.  
+  [GitHub](https://github.com/getarcaneapp/arcane) · [Website](https://getarcane.app)
 
 ### Coolify ![stars](https://img.shields.io/github/stars/coollabsio/coolify?style=flat-square&label=★&color=gold)
 
@@ -76,12 +171,34 @@ Self-hosted platform to deploy apps, databases and 360+ one-click services on yo
 Web interface for Docker Compose stacks: create, edit, start and update compose.yaml files in the browser, while the files stay as normal files on your disk.  
   [GitHub](https://github.com/louislam/dockge) · [Website](https://dockge.kuma.pet/)
 
+### Komodo ![stars](https://img.shields.io/github/stars/moghtech/komodo?style=flat-square&label=★&color=gold)
+
+This web app manages Docker containers, Compose stacks and image builds on several servers, and can redeploy a stack when its Git repository changes.  
+  [GitHub](https://github.com/moghtech/komodo) · [Website](https://komo.do)
+
 ### Portainer ![stars](https://img.shields.io/github/stars/portainer/portainer?style=flat-square&label=★&color=gold)
 
 It gives you a web interface to manage Docker, Swarm, Podman and Kubernetes environments, so containers, stacks, images and volumes no longer need the command line.  
   [GitHub](https://github.com/portainer/portainer) · [Website](https://www.portainer.io/)
 
+## Data & Databases
+
+### Chroma ![stars](https://img.shields.io/github/stars/chroma-core/chroma?style=flat-square&label=★&color=gold)
+
+Open-source vector database for AI apps with a four-function API: store documents, embed them automatically and query by similarity with metadata filters.  
+  [GitHub](https://github.com/chroma-core/chroma) · [Website](https://www.trychroma.com)
+
+### Qdrant ![stars](https://img.shields.io/github/stars/qdrant/qdrant?style=flat-square&label=★&color=gold)
+
+Fast open-source vector database written in Rust for semantic search, RAG and recommendations, with rich filtering, REST and gRPC APIs.  
+  [GitHub](https://github.com/qdrant/qdrant) · [Website](https://qdrant.tech)
+
 ## Development & DevOps
+
+### code-server ![stars](https://img.shields.io/github/stars/coder/code-server?style=flat-square&label=★&color=gold)
+
+This server runs VS Code on your own machine and opens it in the browser, so you can work on the same projects from any device.  
+  [GitHub](https://github.com/coder/code-server) · [Website](https://coder.com/docs/code-server)
 
 ### Gitea ![stars](https://img.shields.io/github/stars/go-gitea/gitea?style=flat-square&label=★&color=gold)
 
@@ -156,6 +273,11 @@ Lightweight server monitoring with a hub and small agents: CPU, memory, disk, ne
 Dashboards and alerts for metrics, logs and traces from Prometheus, InfluxDB, Loki, PostgreSQL and many other sources, in one web interface.  
   [GitHub](https://github.com/grafana/grafana) · [Website](https://grafana.com/)
 
+### Langfuse ![stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=★&color=gold)
+
+Open-source platform for tracing, evaluating and monitoring LLM apps and agents, with prompt management, cost tracking and OpenTelemetry support.  
+  [GitHub](https://github.com/langfuse/langfuse) · [Website](https://langfuse.com)
+
 ### Uptime Kuma ![stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=flat-square&label=★&color=gold)
 
 It checks websites, servers and services at short intervals and alerts you through Telegram, Discord, email and many other channels as soon as something goes down.  
@@ -207,12 +329,22 @@ Self-hosted cloud for files, calendars and contacts with sync to all devices, sh
 Self-hosted identity provider for single sign-on across your apps, with OAuth2/OIDC, SAML, LDAP, multi-factor login and a login gate for apps without SSO.  
   [GitHub](https://github.com/goauthentik/authentik) · [Website](https://goauthentik.io/)
 
+### Pocket ID ![stars](https://img.shields.io/github/stars/pocket-id/pocket-id?style=flat-square&label=★&color=gold)
+
+This OIDC provider lets people sign in to your self-hosted apps with a passkey, so nobody has to remember a separate password for each service.  
+  [GitHub](https://github.com/pocket-id/pocket-id) · [Website](https://pocket-id.org)
+
 ### Vaultwarden ![stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=flat-square&label=★&color=gold)
 
 It lets families and small organizations host their own password vault server that works with the official Bitwarden apps, written in Rust for modest hardware.  
   [GitHub](https://github.com/dani-garcia/vaultwarden)
 
 ## Storage & Backup
+
+### Kopia ![stars](https://img.shields.io/github/stars/kopia/kopia?style=flat-square&label=★&color=gold)
+
+This backup tool saves encrypted snapshots of your files to a local disk, a NAS or cloud storage and uploads only the parts that have changed.  
+  [GitHub](https://github.com/kopia/kopia) · [Website](https://kopia.io)
 
 ### Syncthing ![stars](https://img.shields.io/github/stars/syncthing/syncthing?style=flat-square&label=★&color=gold)
 
@@ -221,4 +353,4 @@ Keeps folders in sync between your computers, phone and server directly and encr
 
 ---
 
-<div align="center"><sub>Last synced: 2026-12-27 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
+<div align="center"><sub>Last synced: 2026-12-28 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
