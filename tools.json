@@ -70,6 +70,13 @@
     "website_url": "https://invoke.ai"
   },
   {
+    "name": "SD.Next",
+    "description": "This web interface creates and edits images and videos with AI models on your own computer and supports graphics cards from NVIDIA, AMD and Intel.",
+    "category": "AI Images & Video",
+    "github_url": "https://github.com/vladmandic/sdnext",
+    "website_url": "https://vladmandic.github.io/sdnext/"
+  },
+  {
     "name": "LiteLLM",
     "description": "Self-hosted AI gateway that puts over 100 LLM providers behind one OpenAI-compatible API, with virtual keys, budgets, spend tracking and an admin UI.",
     "category": "AI Servers & Speech",
@@ -105,6 +112,13 @@
     "website_url": "https://vllm.ai"
   },
   {
+    "name": "Appwrite",
+    "description": "This backend platform gives web and mobile apps user accounts, databases, file storage, functions and messaging, so you do not build these parts yourself.",
+    "category": "APIs & Backend Platforms",
+    "github_url": "https://github.com/appwrite/appwrite",
+    "website_url": "https://appwrite.io"
+  },
+  {
     "name": "PocketBase",
     "description": "Open source backend in a single file with an SQLite database, realtime subscriptions, user and file management, an admin dashboard and a REST-style API.",
     "category": "APIs & Backend Platforms",
@@ -119,6 +133,13 @@
     "website_url": "https://supabase.com"
   },
   {
+    "name": "Activepieces",
+    "description": "This no-code tool automates tasks between online services: you choose a trigger, add steps in a visual builder and let the flow run on your own server.",
+    "category": "Automation & Workflows",
+    "github_url": "https://github.com/activepieces/activepieces",
+    "website_url": "https://www.activepieces.com"
+  },
+  {
     "name": "Node-RED",
     "description": "This low-code tool connects devices, online services and data in the browser: you draw a flow between ready-made nodes and deploy it with one click.",
     "category": "Automation & Workflows",
@@ -131,6 +152,13 @@
     "category": "Automation & Workflows",
     "github_url": "https://github.com/n8n-io/n8n",
     "website_url": "https://n8n.io/"
+  },
+  {
+    "name": "Jitsi Meet",
+    "description": "This video conferencing software runs meetings in the browser on your own server: participants open a link and join with camera, microphone or screen.",
+    "category": "Communication & Collaboration",
+    "github_url": "https://github.com/jitsi/jitsi-meet",
+    "website_url": "https://jitsi.org/jitsi-meet/"
   },
   {
     "name": "Mattermost",
@@ -187,6 +215,13 @@
     "category": "Data & Databases",
     "github_url": "https://github.com/chroma-core/chroma",
     "website_url": "https://www.trychroma.com"
+  },
+  {
+    "name": "Grist",
+    "description": "This spreadsheet works like a database: tables have fixed column types and links, and you build forms, charts and dashboards on top of them.",
+    "category": "Data & Databases",
+    "github_url": "https://github.com/gristlabs/grist-core",
+    "website_url": "https://www.getgrist.com"
   },
   {
     "name": "Qdrant",
@@ -250,6 +285,13 @@
     "category": "Home Automation & IoT",
     "github_url": "https://github.com/home-assistant/core",
     "website_url": "https://www.home-assistant.io/"
+  },
+  {
+    "name": "Zigbee2MQTT",
+    "description": "This bridge connects Zigbee lamps, sensors and switches from many brands to your smart home through MQTT, without the hub of each manufacturer.",
+    "category": "Home Automation & IoT",
+    "github_url": "https://github.com/Koenkk/zigbee2mqtt",
+    "website_url": "https://www.zigbee2mqtt.io"
   },
   {
     "name": "Audiobookshelf",
@@ -343,6 +385,13 @@
     "website_url": "https://wg-easy.github.io/wg-easy/latest/"
   },
   {
+    "name": "Homarr",
+    "description": "This start page for your home server puts links, status and live data of your apps on one board that you arrange in the browser by drag and drop.",
+    "category": "Productivity & Organization",
+    "github_url": "https://github.com/homarr-labs/homarr",
+    "website_url": "https://homarr.dev"
+  },
+  {
     "name": "Homepage",
     "description": "Customizable start page for your homelab with service links, Docker status and live widgets for over 100 apps, configured through simple YAML files.",
     "category": "Productivity & Organization",
@@ -376,6 +425,13 @@
     "category": "Security & Identity",
     "github_url": "https://github.com/goauthentik/authentik",
     "website_url": "https://goauthentik.io/"
+  },
+  {
+    "name": "Duplicati",
+    "description": "This backup program encrypts your files and saves them on a schedule to cloud storage or another server, with a web interface for setup and restore.",
+    "category": "Storage & Backup",
+    "github_url": "https://github.com/duplicati/duplicati",
+    "website_url": "https://duplicati.com"
   },
   {
     "name": "Kopia",

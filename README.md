@@ -3,11 +3,11 @@
 
 # ToolIndex — Homelab Tools
 
-**56 curated homelab tools**, automatically synced nightly from [ToolIndex](https://toolindex.dev).
+**64 curated homelab tools**, automatically synced nightly from [ToolIndex](https://toolindex.dev).
 
 [![Visit ToolIndex](https://img.shields.io/badge/Visit%20ToolIndex-black?style=for-the-badge)](https://toolindex.dev)
 
-![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--28-brightgreen?style=flat-square)
+![Last Synced](https://img.shields.io/badge/last%20synced-2026--12--29-brightgreen?style=flat-square)
 </div>
 
 ---
@@ -16,22 +16,22 @@
 
 - [AI Apps & Workflows](#ai-apps-workflows) (3)
 - [AI Chat & Assistants](#ai-chat-assistants) (5)
-- [AI Images & Video](#ai-images-video) (2)
+- [AI Images & Video](#ai-images-video) (3)
 - [AI Servers & Speech](#ai-servers-speech) (5)
-- [APIs & Backend Platforms](#apis-backend-platforms) (2)
-- [Automation & Workflows](#automation-workflows) (2)
-- [Communication & Collaboration](#communication-collaboration) (2)
+- [APIs & Backend Platforms](#apis-backend-platforms) (3)
+- [Automation & Workflows](#automation-workflows) (3)
+- [Communication & Collaboration](#communication-collaboration) (3)
 - [Containers & Orchestration](#containers-orchestration) (5)
-- [Data & Databases](#data-databases) (2)
+- [Data & Databases](#data-databases) (3)
 - [Development & DevOps](#development-devops) (3)
 - [Documents & Knowledge](#documents-knowledge) (3)
-- [Home Automation & IoT](#home-automation-iot) (2)
+- [Home Automation & IoT](#home-automation-iot) (3)
 - [Media & Streaming](#media-streaming) (4)
 - [Monitoring & Observability](#monitoring-observability) (4)
 - [Networking & Remote Access](#networking-remote-access) (5)
-- [Productivity & Organization](#productivity-organization) (2)
+- [Productivity & Organization](#productivity-organization) (3)
 - [Security & Identity](#security-identity) (3)
-- [Storage & Backup](#storage-backup) (2)
+- [Storage & Backup](#storage-backup) (3)
 
 ---
 
@@ -91,6 +91,11 @@ Modular node-based engine for generating images, video, audio and 3D with open m
 Open-source creative engine for images and video with a layered canvas, node workflows and model manager, running on your own GPU or in Docker.  
   [GitHub](https://github.com/invoke-ai/InvokeAI) · [Website](https://invoke.ai)
 
+### SD.Next ![stars](https://img.shields.io/github/stars/vladmandic/sdnext?style=flat-square&label=★&color=gold)
+
+This web interface creates and edits images and videos with AI models on your own computer and supports graphics cards from NVIDIA, AMD and Intel.  
+  [GitHub](https://github.com/vladmandic/sdnext) · [Website](https://vladmandic.github.io/sdnext/)
+
 ## AI Servers & Speech
 
 ### LiteLLM ![stars](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square&label=★&color=gold)
@@ -120,6 +125,11 @@ Fast open-source engine for running large language models on your own GPUs, with
 
 ## APIs & Backend Platforms
 
+### Appwrite ![stars](https://img.shields.io/github/stars/appwrite/appwrite?style=flat-square&label=★&color=gold)
+
+This backend platform gives web and mobile apps user accounts, databases, file storage, functions and messaging, so you do not build these parts yourself.  
+  [GitHub](https://github.com/appwrite/appwrite) · [Website](https://appwrite.io)
+
 ### PocketBase ![stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=flat-square&label=★&color=gold)
 
 Open source backend in a single file with an SQLite database, realtime subscriptions, user and file management, an admin dashboard and a REST-style API.  
@@ -132,6 +142,11 @@ This backend platform gives web and mobile apps a Postgres database with sign-in
 
 ## Automation & Workflows
 
+### Activepieces ![stars](https://img.shields.io/github/stars/activepieces/activepieces?style=flat-square&label=★&color=gold)
+
+This no-code tool automates tasks between online services: you choose a trigger, add steps in a visual builder and let the flow run on your own server.  
+  [GitHub](https://github.com/activepieces/activepieces) · [Website](https://www.activepieces.com)
+
 ### n8n ![stars](https://img.shields.io/github/stars/n8n-io/n8n?style=flat-square&label=★&color=gold)
 
 It connects apps and AI models in visual workflows, so you can automate tasks across hundreds of services and add custom code wherever the building blocks end.  
@@ -143,6 +158,11 @@ This low-code tool connects devices, online services and data in the browser: yo
   [GitHub](https://github.com/node-red/node-red) · [Website](https://nodered.org)
 
 ## Communication & Collaboration
+
+### Jitsi Meet ![stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=flat-square&label=★&color=gold)
+
+This video conferencing software runs meetings in the browser on your own server: participants open a link and join with camera, microphone or screen.  
+  [GitHub](https://github.com/jitsi/jitsi-meet) · [Website](https://jitsi.org/jitsi-meet/)
 
 ### Mattermost ![stars](https://img.shields.io/github/stars/mattermost/mattermost?style=flat-square&label=★&color=gold)
 
@@ -187,6 +207,11 @@ It gives you a web interface to manage Docker, Swarm, Podman and Kubernetes envi
 
 Open-source vector database for AI apps with a four-function API: store documents, embed them automatically and query by similarity with metadata filters.  
   [GitHub](https://github.com/chroma-core/chroma) · [Website](https://www.trychroma.com)
+
+### Grist ![stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=flat-square&label=★&color=gold)
+
+This spreadsheet works like a database: tables have fixed column types and links, and you build forms, charts and dashboards on top of them.  
+  [GitHub](https://github.com/gristlabs/grist-core) · [Website](https://www.getgrist.com)
 
 ### Qdrant ![stars](https://img.shields.io/github/stars/qdrant/qdrant?style=flat-square&label=★&color=gold)
 
@@ -238,6 +263,11 @@ Local NVR for IP cameras with realtime AI object detection, 24/7 and event recor
 
 It connects smart home devices from many brands on a server in your home, so you can control them from one dashboard and automate them without a cloud service.  
   [GitHub](https://github.com/home-assistant/core) · [Website](https://www.home-assistant.io/)
+
+### Zigbee2MQTT ![stars](https://img.shields.io/github/stars/Koenkk/zigbee2mqtt?style=flat-square&label=★&color=gold)
+
+This bridge connects Zigbee lamps, sensors and switches from many brands to your smart home through MQTT, without the hub of each manufacturer.  
+  [GitHub](https://github.com/Koenkk/zigbee2mqtt) · [Website](https://www.zigbee2mqtt.io)
 
 ## Media & Streaming
 
@@ -312,6 +342,11 @@ WireGuard VPN server with a web interface: create clients, scan QR codes on your
 
 ## Productivity & Organization
 
+### Homarr ![stars](https://img.shields.io/github/stars/homarr-labs/homarr?style=flat-square&label=★&color=gold)
+
+This start page for your home server puts links, status and live data of your apps on one board that you arrange in the browser by drag and drop.  
+  [GitHub](https://github.com/homarr-labs/homarr) · [Website](https://homarr.dev)
+
 ### Homepage ![stars](https://img.shields.io/github/stars/gethomepage/homepage?style=flat-square&label=★&color=gold)
 
 Customizable start page for your homelab with service links, Docker status and live widgets for over 100 apps, configured through simple YAML files.  
@@ -341,6 +376,11 @@ It lets families and small organizations host their own password vault server th
 
 ## Storage & Backup
 
+### Duplicati ![stars](https://img.shields.io/github/stars/duplicati/duplicati?style=flat-square&label=★&color=gold)
+
+This backup program encrypts your files and saves them on a schedule to cloud storage or another server, with a web interface for setup and restore.  
+  [GitHub](https://github.com/duplicati/duplicati) · [Website](https://duplicati.com)
+
 ### Kopia ![stars](https://img.shields.io/github/stars/kopia/kopia?style=flat-square&label=★&color=gold)
 
 This backup tool saves encrypted snapshots of your files to a local disk, a NAS or cloud storage and uploads only the parts that have changed.  
@@ -353,4 +393,4 @@ Keeps folders in sync between your computers, phone and server directly and encr
 
 ---
 
-<div align="center"><sub>Last synced: 2026-12-28 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
+<div align="center"><sub>Last synced: 2026-12-29 · Powered by <a href="https://toolindex.dev">ToolIndex</a></sub></div>
